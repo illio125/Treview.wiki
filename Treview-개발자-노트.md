@@ -48,3 +48,14 @@ source 'https://rails-assets.org' do
   gem 'rails-assets-jasny-bootstrap'
 end
 ```
+
+## app/assets/javascripts/application.js
+```
+//= require jquery
+//= require jquery_ujs
+//= require jquery-ui
+//= require bootstrap-sprockets
+//= require jasny-bootstrap
+
+//= require_tree .
+```
