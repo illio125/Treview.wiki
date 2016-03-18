@@ -7,7 +7,7 @@
 * rails g scaffold dummy name
 * rake db:migrate
 * rails s  
-http://localhost:3000/dummies 동작 확인
+주1. http://localhost:3000/dummies 동작 확인
 
 ## Git Repo
 * git init
