@@ -16,3 +16,9 @@
 * git commit -m 'Initialize the Repo'
 * git push -u origin master
 
+## Setup for Testing and Debugging
+* Gemfile  
+`group :development, :test do  
+  gem 'byebug'  
+  gem 'pry-byebug'  
+end`
